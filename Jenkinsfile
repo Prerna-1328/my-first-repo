@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Fetching file') {
             steps {
-                git "https://github.com/Prerna-1328/Sample-Java-Project"          
+                git "https://github.com/Prerna-1328/my-first-repo.git"          
                 
             }
         }
