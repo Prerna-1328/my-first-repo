@@ -23,7 +23,7 @@ pipeline {
     }
     post {
         success{
-            echo 'Pipeline executed successfully'
+            echo 'Pipeline executed successfullyyy'
         }
         failure{
             echo 'Pipeleine Failed to load'
